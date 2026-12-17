@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nutrició i Embaràs - Josep Painous</title>
+    <style>
+        :root {
+            --primary-color: #2c5282;
+            --accent-color: #059669;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-color: #334155;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            padding: 2rem 1rem;
+        }
+
+        .container {
+            max-width: 800px;
+            width: 100%;
+            text-align: center;
+        }
+
+        /* Capçalera */
+        header {
+            margin-bottom: 3rem;
+        }
+
+        .logo {
+            max-width: 180px;
+            height: auto;
+            margin-bottom: 1.5rem;
+        }
+
+        h1 {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #64748b;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 0.5rem;
+        }
+
+        h2 {
+            font-size: 2.2rem;
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: var(--accent-color);
+            font-weight: 500;
+        }
+
+        /* Seccions d'enllaços */
+        .section-title {
+            font-size: 1.3rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+            margin-top: 2.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #e2e8f0;
+            display: inline-block;
+        }
+
+        .links-container {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        @media (min-width: 600px) {
+            .links-container.horizontal {
+                flex-direction: row;
+                justify-content: center;
+            }
+        }
+
+        /* Targetes d'enllaç */
+        .link-card {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1.2rem 1.5rem;
+            background-color: var(--card-bg);
+            border: 2px solid #e2e8f0;
+            border-radius: 12px;
+            text-decoration: none;
+            color: var(--text-color);
+            font-size: 1.1rem;
+            font-weight: 600;
+            transition: all 0.2s ease;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        .link-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+        }
+
+        .link-card.primary {
+            border-color: var(--primary-color);
+            color: var(--primary-color);
+        }
+        .link-card.primary:hover {
+            background-color: var(--primary-color);
+            color: white;
+        }
+
+        .link-card.accent {
+            border-color: var(--accent-color);
+            color: var(--accent-color);
+        }
+        .link-card.accent:hover {
+            background-color: var(--accent-color);
+            color: white;
+        }
+
+        .link-card .icon {
+            margin-right: 12px;
+            font-size: 1.4rem;
+        }
+
+        /* Peu de pàgina */
+        footer {
+            margin-top: auto;
+            padding-top: 3rem;
+            font-size: 0.9rem;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <img src="https://jpainous.github.io/manuals_jpainousnie/logo_jpnie0.png" alt="Logo Josep Painous" class="logo">
+            <h1>JOSEP PAINOUS · NUTRICIÓ I ESPORT</h1>
+            <h2>Nutrició i embaràs</h2>
+            <p class="subtitle">Guia completa per acompanyar cada etapa</p>
+        </header>
+
+        <main>
+            <!-- Secció del Manual -->
+            <h3 class="section-title">📖 Descarrega el Manual</h3>
+            <div class="links-container horizontal">
+                <a href="https://ja.cat/nutri_embaras" class="link-card primary" target="_blank">
+                    <span class="icon"></span> CATALÀ
+                </a>
+                <a href="https://ja.cat/nutri_embarazo" class="link-card primary" target="_blank">
+                    <span class="icon"></span> CASTELLÀ
+                </a>
+                <a href="https://ja.cat/nutri_pregnancy" class="link-card primary" target="_blank">
+                    <span class="icon"></span> ANGLÈS
+                </a>
+            </div>
+
+            <!-- Secció de Material Complementari -->
+            <h3 class="section-title">🎓 Material Interactiu i de Consulta</h3>
+            <div class="links-container">
+                <a href="https://ja.cat/presentacio_nutri_embaras" class="link-card accent" target="_blank">
+                    <span class="icon">📊</span> Presentació per a l'aula (HTML)
+                </a>
+                <a href="https://ja.cat/nutri_embaras_exercicis" class="link-card accent" target="_blank">
+                    <span class="icon">✏️</span> Exercicis interactius i fulls per imprimir
+                </a>
+            </div>
+        </main>
+
+        <footer>
+            <p>© 2026 Josep Painous Martí · Nutrició i Dietètica</p>
+        </footer>
+    </div>
+
+</body>
+</html>
