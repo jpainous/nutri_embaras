@@ -8,6 +8,7 @@
         :root {
             --primary-color: #2c5282;
             --accent-color: #059669;
+            --warning-color: #f59e0b;
             --bg-color: #f8fafc;
             --card-bg: #ffffff;
             --text-color: #334155;
@@ -140,12 +141,35 @@
             font-size: 1.4rem;
         }
 
+        /* Quadre d'actualització */
+        .update-box {
+            background-color: #fffbeb;
+            border-left: 4px solid var(--warning-color);
+            padding: 15px 20px;
+            margin: 2rem auto;
+            border-radius: 6px;
+            max-width: 500px;
+            text-align: left;
+            font-size: 0.9rem;
+            color: #92400e;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+        .update-box strong {
+            display: block;
+            margin-bottom: 5px;
+            color: #78350f;
+            font-size: 1rem;
+        }
+
         /* Peu de pàgina */
         footer {
             margin-top: auto;
-            padding-top: 3rem;
-            font-size: 0.9rem;
+            padding-top: 2rem;
+            font-size: 0.85rem;
             color: #94a3b8;
+            border-top: 1px solid #e2e8f0;
+            width: 100%;
+            max-width: 800px;
         }
     </style>
 </head>
@@ -164,13 +188,13 @@
             <h3 class="section-title">📖 Descarrega el Manual</h3>
             <div class="links-container horizontal">
                 <a href="https://ja.cat/nutri_embaras" class="link-card primary" target="_blank">
-                    <span class="icon"></span> CATALÀ
+                    <span class="icon">🇦🇩</span> CATALÀ
                 </a>
                 <a href="https://ja.cat/nutri_embarazo" class="link-card primary" target="_blank">
-                    <span class="icon"></span> CASTELLÀ
+                    <span class="icon">🇪🇸</span> CASTELLÀ
                 </a>
                 <a href="https://ja.cat/nutri_pregnancy" class="link-card primary" target="_blank">
-                    <span class="icon"></span> ANGLÈS
+                    <span class="icon">🇬🇧</span> ANGLÈS
                 </a>
             </div>
 
@@ -185,6 +209,12 @@
                 </a>
             </div>
         </main>
+
+        <!-- Quadre d'informació d'actualització -->
+        <div class="update-box">
+            <strong>⚠️ Pendent de millores</strong>
+            <span>Data última actualització: 17-12-2026</span>
+        </div>
 
         <footer>
             <p>© 2026 Josep Painous Martí · Nutrició i Dietètica</p>
